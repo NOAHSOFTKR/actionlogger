@@ -1,0 +1,5 @@
+log-actions:
+  block-break: true
+  block-place: true
+  chest-open: true
+  command-use: true
